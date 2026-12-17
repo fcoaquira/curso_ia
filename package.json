@@ -1,0 +1,14 @@
+{
+  "name": "canchas-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de Gestión de Canchas, Reservas, POS y App Móvil",
+  "scripts": {
+    "dev": "node start-dev.mjs",
+    "dev:expo": "node start-dev.mjs --expo",
+    "migrate": "npm --prefix backend run migrate",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix backend run build && npm --prefix web run build && npm --prefix mobile run typecheck && npm --prefix mobile run build:web"
+  }
+}
